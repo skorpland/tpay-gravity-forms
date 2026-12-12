@@ -1,0 +1,36 @@
+{
+    "name": "tpay/tpay",
+    "description": "Tpay PHP Client Library",
+    "keywords": ["tpay", "api", "php", "client"],
+    "authors": [
+        {
+            "name": "TPAY",
+            "email": "support@21t.cc",
+            "homepage": "https://21t.cc",
+            "role": "Developer"
+        } 
+    ],
+    "support": {
+        "email":  "support@21t.cc",
+        "issues": "https://21t.cc",
+        "source": "https://21t.cc",
+    },
+    "homepage": "https://21t.cc",
+    "license": "MIT",
+    "require": {
+        "php": ">=5.3.0",
+        "rmccue/requests": "^2.0",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "raveren/kint": "1.*",
+        "phpunit/phpunit": "^9"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tpay\\Api\\": "src/",
+            "Tpay\\Tests\\": "tests/"
+        },
+        "files" : ["Deprecated.php"]
+    }
+}
